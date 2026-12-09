@@ -11,6 +11,7 @@
 - [フォークと派生プロジェクト](#forks-and-derivatives)
 - [テスト・QA ツール](#testing-and-qa-tools)
 - [ブラウザー自動化とワークフロー](#browser-automation-and-workflows)
+- [MCP サーバー](#mcp-servers)
 - [Web レンダリングとデータ抽出](#web-rendering-and-extraction)
 - [エージェントフレームワークとワークスペース](#agent-frameworks-and-workspaces)
 - [パッケージングとデプロイ](#packaging-and-deployment)
@@ -32,6 +33,8 @@
 - [CodeceptJS](https://github.com/codeceptjs/CodeceptJS) - 実験的な Moli バックエンドで E2E テストを実行できます。
 - **[e2e](https://github.com/e2e-inc/e2e) - 自然言語の指示で購入手続きなどを Moli 上でテストでき、検証済みの操作はモデルを再度呼び出さずに再生できます。**
 - [KMJ CodeBridge](https://github.com/kmjtechno/kmj-codebridge) - 指定の公開テストページから本文を抽出できるか、必要に応じて Moli で確認します。
+- [mtw-e2e-runner](https://github.com/fastslack/mtw-e2e-runner) - `moli` ドライバーで JSON 定義の E2E テストを実行し、クリックやスクリーンショットに必要なレイアウトを有効にするため `moli serve --layout` を使います。
+- [Taiko](https://docs.taiko.dev/experimental-features/#moli-support) - ローカルの Moli に実験的に対応し、タスクを追加して一覧に表示されることを確認する例を紹介しています。
 
 <a id="browser-tools-and-mcp"></a>
 <a id="browser-automation-and-workflows"></a>
@@ -40,19 +43,29 @@
 
 - [Browser Bridge for Muse](https://github.com/rehantheorylab-pixel/browser-bridge-for-muse) - Muse の Playwright ブラウザーとしてローカルの Moli を選べます。
 - [chatctl](https://github.com/ironpark/toolz/tree/main/cli/chatctl) - Chrome でログインすれば、Moli を使ってターミナルからチャット履歴を読めます。
+- [chrome-use](https://github.com/leeguooooo/chrome-use/blob/v1.5.297/README.md?plain=1#L326) - 別途起動した Moli サーバーに `--cdp` で接続し、フォーム入力、クリック、スクリーンショットの撮影を行う方法を紹介しています。
 - [Delta Browser](https://github.com/DevAnimecx/deltabrowser) - x86_64 Linux 上で Moli をサンドボックスに隔離して MCP のブラウザーセッションを実行します。
 - **[dsh-moli](https://github.com/27painter/dsh-moli) - Moli エンジンを基盤とし、DeepSeek Harness、Codex、OpenCode で使えるブラウザーツールです（エンジンは別途インストール）。**
+- [Huginn](https://github.com/huginn/huginn/wiki/Browser-Emulation-using-Moli) - ローカルスクリプトで Moli がレンダリングした HTML を Huginn に送り、時刻表に変更があったときだけイベントを生成する例です。
 - [Moli Job Apply](https://github.com/mcaupybugs/claude-job-apply-skill-moli) - 応募フォームに入力し、送信前に確認を求める実験的な求職アシスタントです。
-- [sessfork](https://github.com/wasabihu/sessfork) - ローカルの Chrome プロファイルをロックせず、1 コマンドでログイン状態を AI エージェントがバックグラウンドで使うヘッドレスブラウザーに複製します。
+- [Navigera](https://andrey-usa.github.io/navigera/concepts/obscura-moli.html) - 実験的な `--engine moli` オプションを選ぶと、Moli 1.1.28 以降ではリアルタイムレイアウトが自動的に有効になります。
+- [Puppeteer Sharp](https://www.puppeteersharp.com/docs/ConnectToMoli/) - C# アプリからローカルの Moli に接続し、注文を確定してステータスの変化を確認する方法を紹介しています。
+
+<a id="mcp-servers"></a>
+
+## MCP サーバー
+
+- [sessfork](https://github.com/wasabihu/sessfork) - ローカルの Chrome のログイン状態をエージェントのバックグラウンドブラウザーに引き継ぎ、Moli を選んだ場合は `sessfork-mcp` が macOS と Linux ではパイプ、Windows ではローカル WebSocket で接続します。
 
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>
 
 ## Web レンダリングとデータ抽出
 
-- [888-url2md](https://github.com/tbdavid2019/888-url2md) - 複数の URL をまとめて Markdown に変換し、JavaScript が必要なページは Moli で描画します。
+- [888-url2md](https://github.com/tbdavid2019/888-url2md#3-docker-compose) - URL を Markdown や JSON に変換し、Docker 版では対応するブラウザー経由のテキスト抽出に Moli を優先し、必要に応じて Chrome に切り替えます。
 - [A3S Search](https://github.com/A3S-Lab/Search) - 検索で見つけた JavaScript 依存のページを Moli で読み取ります。
 - [Brains](https://github.com/YuniqueUnic/brains) - Moli を使って動的なページを履歴付きの Markdown ノートとして保存できます。
+- [Browser4](https://github.com/platonai/Browser4/blob/main/docs/browser-kernel-support.md) - ローカルの Moli を起動し、ブラウザープロセスごとに 1 ページずつクロールしてコンテンツを抽出できます。
 - **[CTI Expert](https://github.com/7onez/cti-expert) - 脅威情報の調査で、JavaScript の実行後に表示されるページ内容を Moli で取得します。 [Moli のインストール（第 4 節）](https://github.com/7onez/cti-expert/blob/main/scripts/platform-setup.md#4-fastest-path--run-the-bundled-installer-once)**
 - [HEIS](https://github.com/u4399com-beep/heis) - Moli を使って動的に読み込まれるウェブ小説の章を収集できます。
 - [hermes-dev](https://github.com/Sucotasch/hermes-dev#4-deepseek-harness-bridge-agents-own-web-tooling) - `mfetch` は Moli を直接呼んでページを Markdown で読み取り、`render` はブラウザーでの描画が必要なときに Moli を使い、どちらも HTTP に切り替えられます。
@@ -71,15 +84,16 @@
 ## エージェントフレームワークとワークスペース
 
 - [A3S Code](https://github.com/A3S-Lab/Code) - コーディングエージェントのウェブ検索用に、検証済みの Moli を自動で用意します。
-- [agent-fabric](https://github.com/BlueTeam-OU/agent-fabric) - コーディングエージェントごとに専用の一時的な Moli ブラウザーセッションを用意します。
+- [agent-fabric](https://github.com/BlueTeam-OU/agent-fabric/blob/main/docs/moli.md) - 複数のコーディングエージェントを管理し、各エージェントが Moli で Web ページを Markdown として読み取れるようにします。
 - [agnostic-router-kit](https://github.com/adelvillar1/agnostic-router-kit) - ワークフローで JavaScript ページを読み取るときは、まずローカルの Moli を使います。
 - [AION](https://github.com/JayCRL/AION) - Moli で読み取った動的ページをエージェントの作業画面にカード形式で表示します。
 - [dsh-qq-bot](https://github.com/arrow1031-dev/dsh-qq-bot) - QQ ボットが必要に応じてローカルの Moli でリンク先を Markdown として読み取れます。
 - [Internkim](https://github.com/yeomyeonggeori/internkim) - チームの AI アシスタントがローカルの Moli を使って公開ウェブページを閲覧できます。
 - [Lumen](https://github.com/Andrea17982/Lumen) - Claude Code や Codex がデスクトップで共用できる Moli ブラウザーツールを同梱します。
-- [mem0-omp](https://github.com/millianlmx/mem0-omp) - コーディングエージェントがトークン認証を通してコンテナ内の Moli ブラウザーに接続できます。
+- [mem0-omp](https://github.com/millianlmx/mem0-omp/blob/main/omp-harness/README.md#avec-portainer) - セルフホスト型の OMP コーディングエージェント用サーバーで、Portainer でのデプロイ時にのみ Moli でプルリクエストのプレビューを検証します。
 - [Qianxun](https://github.com/imxood/qianxun) - DeepSeek Harness のデスクトップアプリで、ローカルにある Moli とそのバージョンを検出します。
 - [Relay](https://github.com/arcwright42/Relay) - Moli でリンク先を読み込み、ページがタイムアウトしてもプロンプトを送信できます。
+- [SandVault](https://github.com/webcoyote/sandvault/blob/main/README-SV2.md#a-browser-in-the-sandbox) - macOS 向けのプレリリース版サンドボックス `sv2` では、エージェントが `moli` でスクリーンショットを撮影したり、`moli-lite` でレイアウト計算を省いてページを読んだりできます。
 - [Wick](https://github.com/yogasw/wick) - Go エージェントが必要に応じてローカルの Moli でウェブページを Markdown として読めます。
 
 <a id="deployment-and-packaging"></a>
@@ -93,7 +107,7 @@
 - [A3S CLI](https://github.com/A3S-Lab/CLI) - A3S のコマンドラインツールに、対象プラットフォーム用の Moli ランタイムを同梱します。
 - [Homebrew Moli](https://github.com/hoishing/homebrew-moli) - Moli と対応する公式エージェントスキルをまとめて導入できるコミュニティ製の Homebrew tap です。
 - [Lattice](https://github.com/mytecor/lattice/tree/main/profiles/moli) - NixOS 上で Moli をホストし、DevTools からリモートでページをデバッグできます。
-- [moli-snap](https://github.com/sidalit/moli-snap) - スクリーンショットや PDF 用のフォントを Moli に同梱した非公式の Linux 向け Snap です。
+- [moli-snap](https://snapcraft.io/moli) - スクリーンショットと PDF 出力用のフォントを同梱した、非公式の Linux 向け Moli Snap パッケージです。
 - [orbsh/nixos](https://github.com/orbsh/nixos/blob/main/modules/system/units/moli.nix) - Moli のバージョンとチェックサムを固定し、NixOS で同じバイナリをインストールできます。
 - [Railway Moli](https://railway.com/deploy/moli?referralCode=sLjDXb) - Railway に Moli をデプロイし、トークン認証付きでブラウザーにリモート接続できます。
 

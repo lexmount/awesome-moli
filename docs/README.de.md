@@ -11,6 +11,7 @@
 - [Forks und Weiterentwicklungen](#forks-and-derivatives)
 - [Test- und QA-Werkzeuge](#testing-and-qa-tools)
 - [Browserautomatisierung und Workflows](#browser-automation-and-workflows)
+- [MCP-Server](#mcp-servers)
 - [Web-Rendering und Datenextraktion](#web-rendering-and-extraction)
 - [Agenten-Frameworks und Arbeitsbereiche](#agent-frameworks-and-workspaces)
 - [Paketierung und Deployment](#packaging-and-deployment)
@@ -32,6 +33,8 @@
 - [CodeceptJS](https://github.com/codeceptjs/CodeceptJS) - Führt End-to-End-Tests mit einem experimentellen Moli-Backend aus.
 - **[e2e](https://github.com/e2e-inc/e2e) - Testet Abläufe wie den Checkout in Moli mit Anweisungen in natürlicher Sprache und wiederholt geprüfte Aktionen ohne erneuten Modellaufruf.**
 - [KMJ CodeBridge](https://github.com/kmjtechno/kmj-codebridge) - Kann mit Moli prüfen, ob sich Text aus vorgegebenen öffentlichen Testseiten extrahieren lässt.
+- [mtw-e2e-runner](https://github.com/fastslack/mtw-e2e-runner) - Führt in JSON definierte End-to-End-Tests mit dem Treiber `moli` aus, der für Klicks und Screenshots `moli serve --layout` voraussetzt.
+- [Taiko](https://docs.taiko.dev/experimental-features/#moli-support) - Zeigt anhand der experimentellen Unterstützung für eine lokale Moli-Instanz, wie sich eine Aufgabe hinzufügen und in der Liste überprüfen lässt.
 
 <a id="browser-tools-and-mcp"></a>
 <a id="browser-automation-and-workflows"></a>
@@ -40,19 +43,29 @@
 
 - [Browser Bridge for Muse](https://github.com/rehantheorylab-pixel/browser-bridge-for-muse) - Bietet Muse den lokalen Moli-Browser als Option für die Playwright-Automatisierung.
 - [chatctl](https://github.com/ironpark/toolz/tree/main/cli/chatctl) - Nutzt deine Chrome-Anmeldung, um mit Moli Chatverläufe im Terminal zu lesen.
+- [chrome-use](https://github.com/leeguooooo/chrome-use/blob/v1.5.297/README.md?plain=1#L326) - Zeigt, wie man über `--cdp` einen separat gestarteten Moli-Server ansteuert, Formulare ausfüllt, Elemente anklickt und Screenshots erstellt.
 - [Delta Browser](https://github.com/DevAnimecx/deltabrowser) - Führt MCP-Browsersitzungen unter x86_64-Linux in isolierten Moli-Prozessen aus.
 - **[dsh-moli](https://github.com/27painter/dsh-moli) - Bietet Browserwerkzeuge für DeepSeek Harness, Codex und OpenCode auf Basis der separat installierten Moli-Engine.**
+- [Huginn](https://github.com/huginn/huginn/wiki/Browser-Emulation-using-Moli) - Zeigt, wie ein lokales Skript das von Moli gerenderte HTML an Huginn übergibt, damit die Fahrplanüberwachung nur bei Änderungen Ereignisse erzeugt.
 - [Moli Job Apply](https://github.com/mcaupybugs/claude-job-apply-skill-moli) - Dieser experimentelle Assistent füllt Bewerbungsformulare aus und fragt vor dem Absenden nach.
-- [sessfork](https://github.com/wasabihu/sessfork) - Kopiert mit einem Befehl den Anmeldestatus des lokalen Chrome-Profils in den Headless-Browser eines KI-Agenten im Hintergrund, ohne das Profil zu sperren.
+- [Navigera](https://andrey-usa.github.io/navigera/concepts/obscura-moli.html) - Die experimentelle Option `--engine moli` aktiviert ab Moli 1.1.28 automatisch das Echtzeitlayout.
+- [Puppeteer Sharp](https://www.puppeteersharp.com/docs/ConnectToMoli/) - Zeigt, wie eine C#-Anwendung eine lokale Moli-Instanz ansteuert, eine Bestellung bestätigt und den neuen Status prüft.
+
+<a id="mcp-servers"></a>
+
+## MCP-Server
+
+- [sessfork](https://github.com/wasabihu/sessfork) - Überträgt die lokale Chrome-Anmeldung in den Hintergrundbrowser eines Agenten und bindet Moli optional über `sessfork-mcp` an, unter macOS und Linux per Pipe und unter Windows per lokalem WebSocket.
 
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>
 
 ## Web-Rendering und Datenextraktion
 
-- [888-url2md](https://github.com/tbdavid2019/888-url2md) - Wandelt Webseiten stapelweise in Markdown um und rendert JavaScript-Seiten mit Moli.
+- [888-url2md](https://github.com/tbdavid2019/888-url2md#3-docker-compose) - Wandelt URLs in Markdown oder JSON um und nutzt im Docker-Image für die unterstützte browsergestützte Textextraktion zuerst Moli und bei Bedarf Chrome.
 - [A3S Search](https://github.com/A3S-Lab/Search) - Liest mit Moli Suchtreffer, deren Inhalte erst durch JavaScript sichtbar werden.
 - [Brains](https://github.com/YuniqueUnic/brains) - Kann dynamische Webseiten mit Moli als Markdown-Notizen mit Versionsverlauf speichern.
+- [Browser4](https://github.com/platonai/Browser4/blob/main/docs/browser-kernel-support.md) - Kann Moli lokal starten und pro Browserprozess jeweils eine Webseite abrufen und deren Inhalte extrahieren.
 - **[CTI Expert](https://github.com/7onez/cti-expert) - Erfasst für die Bedrohungsanalyse mit Moli Webseiteninhalte, die JavaScript nachlädt. [Moli installieren (Abschnitt 4)](https://github.com/7onez/cti-expert/blob/main/scripts/platform-setup.md#4-fastest-path--run-the-bundled-installer-once)**
 - [HEIS](https://github.com/u4399com-beep/heis) - Kann mit Moli dynamisch geladene Kapitel von Online-Romanen erfassen.
 - [hermes-dev](https://github.com/Sucotasch/hermes-dev#4-deepseek-harness-bridge-agents-own-web-tooling) - `mfetch` liest Webseiten direkt mit Moli als Markdown und `render` nutzt Moli bei Bedarf zum Rendern, wobei beide auf HTTP zurückgreifen können.
@@ -71,15 +84,16 @@
 ## Agenten-Frameworks und Arbeitsbereiche
 
 - [A3S Code](https://github.com/A3S-Lab/Code) - Richtet für die Websuche von Coding-Agenten automatisch einen verifizierten Moli-Browser ein.
-- [agent-fabric](https://github.com/BlueTeam-OU/agent-fabric) - Gibt jedem Coding-Agenten eine eigene temporäre Moli-Browsersitzung.
+- [agent-fabric](https://github.com/BlueTeam-OU/agent-fabric/blob/main/docs/moli.md) - Verwaltet eine Gruppe von Programmieragenten, die Webseiten mit Moli als Markdown lesen.
 - [agnostic-router-kit](https://github.com/adelvillar1/agnostic-router-kit) - Nutzt zuerst den lokalen Moli-Browser, wenn ein Workflow eine JavaScript-Seite lesen soll.
 - [AION](https://github.com/JayCRL/AION) - Bereitet mit Moli gelesene dynamische Webseiten als Karten im Arbeitsbereich des Agenten auf.
 - [dsh-qq-bot](https://github.com/arrow1031-dev/dsh-qq-bot) - Ein QQ-Bot, der verlinkte Seiten bei Bedarf mit lokalem Moli als Markdown liest.
 - [Internkim](https://github.com/yeomyeonggeori/internkim) - Ermöglicht dem KI-Assistenten eines Teams, mit lokalem Moli öffentliche Webseiten zu besuchen.
 - [Lumen](https://github.com/Andrea17982/Lumen) - Liefert ein gemeinsames Moli-Browserwerkzeug für Desktop-Agenten wie Claude Code und Codex mit.
-- [mem0-omp](https://github.com/millianlmx/mem0-omp) - Ermöglicht Coding-Agenten per Token den Zugriff auf einen Moli-Browser im Container.
+- [mem0-omp](https://github.com/millianlmx/mem0-omp/blob/main/omp-harness/README.md#avec-portainer) - Ein selbst gehosteter Server für OMP-Programmieragenten, der Moli nur bei der Bereitstellung über Portainer zur Prüfung von Pull-Request-Vorschauen einsetzt.
 - [Qianxun](https://github.com/imxood/qianxun) - Erkennt in der Desktop-Oberfläche für DeepSeek Harness die lokale Moli-Installation und ihre Version.
 - [Relay](https://github.com/arcwright42/Relay) - Lässt Prompts auch dann absenden, wenn ein Seitenabruf mit Moli zu lange dauert.
+- [SandVault](https://github.com/webcoyote/sandvault/blob/main/README-SV2.md#a-browser-in-the-sandbox) - In der Vorabversion der macOS-Sandbox `sv2` nutzen Agenten `moli` für Screenshots oder `moli-lite` zum Lesen von Webseiten ohne Layoutberechnung.
 - [Wick](https://github.com/yogasw/wick) - Lässt Go-Agenten Webseiten bei Bedarf mit lokalem Moli als Markdown lesen.
 
 <a id="deployment-and-packaging"></a>
@@ -93,7 +107,7 @@ Installationsrezepte und Deployment-Vorlagen aus der Community.
 - [A3S CLI](https://github.com/A3S-Lab/CLI) - Liefert die zur Zielplattform passende Moli-Laufzeitumgebung mit den A3S-Kommandozeilenwerkzeugen aus.
 - [Homebrew Moli](https://github.com/hoishing/homebrew-moli) - Ein Homebrew-Tap der Community, der Moli und die passenden offiziellen Agenten-Skills installiert.
 - [Lattice](https://github.com/mytecor/lattice/tree/main/profiles/moli) - Hostet Moli auf NixOS und ermöglicht die Ferninspektion von Webseiten mit DevTools.
-- [moli-snap](https://github.com/sidalit/moli-snap) - Ein inoffizielles Linux-Snap, das Moli mit Schriftarten für Screenshots und PDFs bündelt.
+- [moli-snap](https://snapcraft.io/moli) - Inoffizielles Snap-Paket für Linux, das Moli mit Schriftarten für Screenshots und PDF-Dateien installiert.
 - [orbsh/nixos](https://github.com/orbsh/nixos/blob/main/modules/system/units/moli.nix) - Legt Version und Prüfsumme von Moli für reproduzierbare NixOS-Installationen fest.
 - [Railway Moli](https://railway.com/deploy/moli?referralCode=sLjDXb) - Stellt Moli auf Railway mit tokenbasiertem Fernzugriff auf den Browser bereit.
 

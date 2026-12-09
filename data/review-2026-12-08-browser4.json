@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-08",
+  "scope": "Review of Browser4 for Browser automation and workflows.",
+  "method": "Read the Browser4 Moli resolver and its plugin manifest at the pinned default-branch commit.",
+  "runtime_tests_run": false,
+  "counts": {
+    "repositories_reviewed": 1,
+    "readme_community_entries": 1,
+    "held_out": 0
+  },
+  "repositories": [
+    {
+      "input_repository": "platonai/Browser4",
+      "canonical_repository": "platonai/Browser4",
+      "repository_id": "124882400",
+      "default_branch": "main",
+      "head_commit": "ffb94877f860b6ce77b11adf7f1cfb3bc4ad5b28",
+      "archived": false,
+      "metadata_url": "https://api.github.com/repos/platonai/Browser4",
+      "metadata_status": "retrieved",
+      "readme_status": "included",
+      "category": "integration",
+      "readme_section": "browser-automation-and-workflows",
+      "readme_name": "Browser4",
+      "readme_url": "https://github.com/platonai/Browser4",
+      "summary": "Browser4 lets users choose Moli as a headless browser for web automation and data extraction.",
+      "source": {
+        "url": "https://github.com/platonai/Browser4/blob/ffb94877f860b6ce77b11adf7f1cfb3bc4ad5b28/browser4-plugins/browser4-browser-moli/src/main/kotlin/ai/platon/pulsar/protocol/browser/resolver/MoliBinaryResolver.kt#L85-L103",
+        "path": "browser4-plugins/browser4-browser-moli/src/main/kotlin/ai/platon/pulsar/protocol/browser/resolver/MoliBinaryResolver.kt",
+        "commit_sha": "ffb94877f860b6ce77b11adf7f1cfb3bc4ad5b28",
+        "blob_sha": "2d5bd7ea2d3fe5e13bba5cdd1afa34ddf1122703",
+        "kind": "implementation-or-package",
+        "retrieved_at_utc": "2026-12-08T06:29:45Z"
+      },
+      "notes": "The browser4-browser-moli plugin enables the optional moli channel. The resolver locates an installed Moli binary and configures its CDP server with layout enabled.",
+      "supplementary_sources": [
+        {
+          "url": "https://github.com/platonai/Browser4/blob/ffb94877f860b6ce77b11adf7f1cfb3bc4ad5b28/browser4-plugins/browser4-browser-moli/src/main/resources/META-INF/browser4-plugin.json#L1-L6",
+          "path": "browser4-plugins/browser4-browser-moli/src/main/resources/META-INF/browser4-plugin.json",
+          "commit_sha": "ffb94877f860b6ce77b11adf7f1cfb3bc4ad5b28",
+          "blob_sha": "16b1270f00333ebed12d288b8dcd61cb5eeb984e",
+          "kind": "implementation-or-package",
+          "retrieved_at_utc": "2026-12-08T06:29:45Z"
+        }
+      ]
+    }
+  ]
+}
