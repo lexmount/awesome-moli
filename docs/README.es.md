@@ -57,6 +57,14 @@
 
 - [sessfork](https://github.com/wasabihu/sessfork) - Traslada la sesión local de Chrome al navegador en segundo plano de un agente y ofrece Moli como opción a través de `sessfork-mcp`, por una tubería en macOS y Linux o por un WebSocket local en Windows.
 
+<a id="mcp-servers"></a>
+
+## Servidores MCP
+
+Servidores MCP que exponen Moli sobre el protocolo que los agentes ya hablan: el navegador se ejecuta en local y se controla directamente a través de su pipe de DevTools, sin un wrapper de Node.js.
+
+- **[sessfork-mcp](https://github.com/wasabihu/sessfork/tree/main/rust/sessfork-mcp) - El servidor MCP nativo en Rust del proyecto sessfork citado arriba: lanza Moli y habla directamente con el pipe remote-debugging, sin runtime de Node.js.**
+
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>
 

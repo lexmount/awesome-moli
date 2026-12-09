@@ -57,6 +57,14 @@
 
 - [sessfork](https://github.com/wasabihu/sessfork) - ローカルの Chrome のログイン状態をエージェントのバックグラウンドブラウザーに引き継ぎ、Moli を選んだ場合は `sessfork-mcp` が macOS と Linux ではパイプ、Windows ではローカル WebSocket で接続します。
 
+<a id="mcp-servers"></a>
+
+## MCP サーバー
+
+Moli を、エージェントがすでに話すプロトコルで使えるようにする MCP サーバーです。ブラウザーはローカルで動作し、Node.js のラッパーを挟まず DevTools パイプで直接操作します。
+
+- **[sessfork-mcp](https://github.com/wasabihu/sessfork/tree/main/rust/sessfork-mcp) - 上記の sessfork プロジェクトに含まれるネイティブ Rust 製 MCP サーバー。Moli を起動し remote-debugging パイプで直接通信するため、Node.js ランタイムは不要です。**
+
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>
 

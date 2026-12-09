@@ -57,6 +57,14 @@
 
 - [sessfork](https://github.com/wasabihu/sessfork) - 把本地 Chrome 登录态带入 Agent 的后台浏览器，选用 Moli 时通过 `sessfork-mcp` 连接，在 macOS 和 Linux 上走管道，在 Windows 上走本地 WebSocket。
 
+<a id="mcp-servers"></a>
+
+## MCP 服务器
+
+把 Moli 交给 agent 已经在用的协议：浏览器在本地运行，直接通过自身的 DevTools 管道驱动，而不是再套一层 Node.js 封装。
+
+- **[sessfork-mcp](https://github.com/wasabihu/sessfork/tree/main/rust/sessfork-mcp) - sessfork 项目（见上文）中的原生 Rust MCP 服务器：直接启动 Moli 并通过 remote-debugging 管道通信，无需 Node.js 运行时。**
+
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>
 
