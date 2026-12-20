@@ -46,6 +46,7 @@
 - [Moli Job Apply](https://github.com/mcaupybugs/claude-job-apply-skill-moli) - An experimental assistant that fills out job applications and asks before submitting.
 - [Navigera](https://andrey-usa.github.io/navigera/concepts/obscura-moli.html) - Offers an experimental `--engine moli` option that enables real-time layout with Moli 1.1.28 or later.
 - [Puppeteer Sharp](https://www.puppeteersharp.com/docs/ConnectToMoli/) - Shows how to connect a C# app to local Moli, confirm an order and verify the updated status.
+- [ReMynd](https://remyndai.com) - Mac과 AI 에이전트에 로컬 포토그래픽 메모리를 제공하는 macOS 데스크톱 앱. 활성 창 캡처와 Mac 로컬 음성 전사를 지원하며 기본적으로 사용자 컴퓨터에 저장됩니다.
 
 <a id="mcp-servers"></a>
 
