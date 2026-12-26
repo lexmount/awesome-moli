@@ -74,6 +74,7 @@
 - [Moli Web Research](https://github.com/assistifyai405/moli-webonderzoek) - Esta herramienta MCP local en fase beta compara capturas guardadas de una página web.
 - [molisnap](https://github.com/7a6163/molisnap) - Prerenderiza aplicaciones de una sola página como HTML legible para rastreadores y bots de IA.
 - [PageSift](https://github.com/YOLOW92/pagesift) - Recurre a Moli para leer el contenido de los iframes que Lightpanda no detecta.
+- [skrape{it}](https://github.com/skrapeit/skrape.it/blob/956b1147f535f06291f5421c4e8b9334152911f8/browser/moli/MOBILE.md) - Convierte páginas renderizadas con JavaScript en clases de datos de Kotlin con una sola dependencia en `commonMain` — la versión preliminar para Kotlin Multiplatform combina Moli, `waitFor` y un DSL de selectores CSS en Linux, macOS y Windows (JVM), Android e iOS.
 - [Smart Tool](https://github.com/AllanSantos-DV/smart-tool-dist) - Permite a los agentes de programación en Windows usar Moli cuando una petición HTTP no devuelve el contenido.
 - [stvdy](https://github.com/jettapindika/stvdy) - Importa páginas web como material de estudio con Moli cuando Exa no consigue extraer el texto.
 - [Vanilla](https://github.com/easylearnfromtw/vanilla) - Permite activar Moli para importar páginas públicas una vez aislado el tráfico saliente.

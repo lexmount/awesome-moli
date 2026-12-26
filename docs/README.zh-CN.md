@@ -74,6 +74,7 @@
 - [Moli Web Research](https://github.com/assistifyai405/moli-webonderzoek) - 本地 MCP 工具测试版，可对比网页在不同时间的快照。
 - [molisnap](https://github.com/7a6163/molisnap) - 把单页应用预渲染成搜索爬虫和 AI 机器人能读取的 HTML。
 - [PageSift](https://github.com/YOLOW92/pagesift) - 可选用 Moli 提取 Lightpanda 读不到的 iframe 内容。
+- [skrape{it}](https://github.com/skrapeit/skrape.it/blob/956b1147f535f06291f5421c4e8b9334152911f8/browser/moli/MOBILE.md) - Kotlin Multiplatform 预览版只需在 `commonMain` 中添加一个依赖，即可在 Linux、macOS 和 Windows（JVM）、Android 及 iOS 上使用 Moli、`waitFor` 和 CSS 选择器 DSL，将 JavaScript 渲染的页面内容映射为 Kotlin 数据类。
 - [Smart Tool](https://github.com/AllanSantos-DV/smart-tool-dist) - Windows 编码 Agent 用 HTTP 读不到正文时，可改用 Moli。
 - [stvdy](https://github.com/jettapindika/stvdy) - Exa 取不到正文时，用 Moli 把网页导入为学习资料。
 - [Vanilla](https://github.com/easylearnfromtw/vanilla) - 隔离出站网络后，可启用 Moli 导入公开网页正文。
