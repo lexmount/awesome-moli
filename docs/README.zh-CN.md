@@ -55,7 +55,7 @@
 
 ## MCP 服务器
 
-- [sessfork](https://github.com/wasabihu/sessfork) - 把本地 Chrome 登录态带入 Agent 的后台浏览器，选用 Moli 时通过 `sessfork-mcp` 连接，在 macOS 和 Linux 上走管道，在 Windows 上走本地 WebSocket。
+- [sessfork](https://github.com/wasabihu/sessfork) - 将本地 Chrome 登录态复刻至 Agent 后台浏览器，并可选通过 `sessfork-mcp`（macOS 和 Linux 走管道、Windows 走本地 WebSocket）接入 Moli，提供按需能力包、原生 WebMCP 桥接、写操作护栏与人工接管。
 
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>

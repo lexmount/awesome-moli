@@ -55,7 +55,7 @@
 
 ## MCP-Server
 
-- [sessfork](https://github.com/wasabihu/sessfork) - Überträgt die lokale Chrome-Anmeldung in den Hintergrundbrowser eines Agenten und bindet Moli optional über `sessfork-mcp` an, unter macOS und Linux per Pipe und unter Windows per lokalem WebSocket.
+- [sessfork](https://github.com/wasabihu/sessfork) - Überträgt die lokale Chrome-Anmeldung in den Hintergrundbrowser eines Agenten und bindet Moli optional über `sessfork-mcp` (Pipe unter macOS und Linux, lokaler WebSocket unter Windows) mit On-Demand-Tool-Packs, nativer WebMCP-Brücke, Schutz vor destruktiven Aktionen und menschlicher Übergabe an.
 
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>

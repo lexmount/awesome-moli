@@ -55,7 +55,7 @@
 
 ## MCP 서버
 
-- [sessfork](https://github.com/wasabihu/sessfork) - 로컬 Chrome 로그인 상태를 에이전트의 백그라운드 브라우저로 가져오며, Moli를 선택하면 `sessfork-mcp`가 macOS와 Linux에서는 파이프로, Windows에서는 로컬 WebSocket으로 연결합니다.
+- [sessfork](https://github.com/wasabihu/sessfork) - 로컬 Chrome 로그인 상태를 에이전트의 백그라운드 브라우저로 가져오며, Moli를 선택하면 `sessfork-mcp`(macOS와 Linux에서는 파이프, Windows에서는 로컬 WebSocket)를 통해 온디맨드 도구 팩, 네이티브 WebMCP 브리지, 파괴적 작업 가드 및 사람에게 넘기기 기능을 제공합니다.
 
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>

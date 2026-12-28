@@ -55,7 +55,7 @@
 
 ## Serveurs MCP
 
-- [sessfork](https://github.com/wasabihu/sessfork) - Transfère la session Chrome locale dans le navigateur d’arrière-plan d’un agent et propose Moli en option via `sessfork-mcp`, par un pipe sous macOS et Linux ou par un WebSocket local sous Windows.
+- [sessfork](https://github.com/wasabihu/sessfork) - Transfère la session Chrome locale dans le navigateur d’arrière-plan d’un agent et associe Moli en option via `sessfork-mcp` (pipe sous macOS et Linux, WebSocket local sous Windows) pour des packs d’outils à la demande, le pont WebMCP natif, des garde-fous contre les actions destructrices et la reprise en main humaine.
 
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>
