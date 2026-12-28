@@ -55,7 +55,7 @@
 
 ## MCP サーバー
 
-- [sessfork](https://github.com/wasabihu/sessfork) - ローカルの Chrome のログイン状態をエージェントのバックグラウンドブラウザーに引き継ぎ、Moli を選んだ場合は `sessfork-mcp` が macOS と Linux ではパイプ、Windows ではローカル WebSocket で接続します。
+- [sessfork](https://github.com/wasabihu/sessfork) - ローカルの Chrome のログイン状態をエージェントのバックグラウンドブラウザーに引き継ぎ、Moli を選んだ場合は `sessfork-mcp`（macOS と Linux ではパイプ、Windows ではローカル WebSocket）経由でオンデマンドツールパック、ネイティブ WebMCP ブリッジ、破壊的操作ガード、および人手への引き継ぎを提供します。
 
 <a id="web-extraction-and-research"></a>
 <a id="web-rendering-and-extraction"></a>

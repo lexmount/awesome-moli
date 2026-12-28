@@ -51,7 +51,7 @@
 
 ## MCP servers
 
-- [sessfork](https://github.com/wasabihu/sessfork) - Forks local Chrome sign-in state into an agent’s background browser, with optional Moli access through `sessfork-mcp` over a pipe on macOS and Linux or a local WebSocket on Windows.
+- [sessfork](https://github.com/wasabihu/sessfork) - Forks local Chrome sign-in state into an agent’s background browser and optionally pairs Moli with `sessfork-mcp` (pipe on macOS and Linux, local WebSocket on Windows) for on-demand tool packs, native WebMCP bridging, destructive-action guards, and human handoff.
 
 <a id="web-extraction-and-research"></a>
 
